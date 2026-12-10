@@ -61,7 +61,7 @@ Requerimientos de dominio
 - Registrar la cantidad de boletas.
 - Registrar el método de pago.
 
-</details>
+</details>  
 #Requerimientos funcionales 
 <details>
 <summary>RF-01. Inicio de sesión</summary>
