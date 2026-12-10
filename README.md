@@ -1,5 +1,7 @@
-# proyectofinal-}
+# proyectofinal
 <details>
+Requerimientos de dominio 
+  <details>
 <summary>RD-01. Límite máximo de boletas por cliente</summary>
 
 **Descripción:** El sistema debe permitir que cada cliente compre un máximo de tres (3) boletas por número de cédula, teniendo en cuenta las compras anteriores.
@@ -60,6 +62,7 @@
 - Registrar el método de pago.
 
 </details>
+#Requerimientos funcionales 
 <details>
 <summary>RF-01. Inicio de sesión</summary>
 
@@ -186,6 +189,7 @@
 - Cerrar la ventana principal.
 
 </details>
+#Requerimientos no funcionales 
 <details>
 <summary>RNF-01. Facilidad de uso</summary>
 
@@ -255,6 +259,7 @@
 **Descripción:** El sistema debe utilizar estructuras de datos para almacenar temporalmente la información de las compras durante la ejecución del programa.
 
 </details>
+#Requerimientos de interfaz
 <details>
 <summary>RI-01. Interfaz de inicio de sesión</summary>
 
@@ -314,6 +319,7 @@
 **Descripción:** Las imágenes de los conciertos y el logo deben visualizarse correctamente dentro de la aplicación.
 
 </details>
+#Requerimientos de validacion 
 <details>
 <summary>VAL-01. Validación de usuario vacío</summary>
 
