@@ -1,6 +1,6 @@
 # proyectofinal
 <details>
-Requerimientos de dominio 
+#Requerimientos de dominio 
   <details>
 <summary>RD-01. Límite máximo de boletas por cliente</summary>
 
